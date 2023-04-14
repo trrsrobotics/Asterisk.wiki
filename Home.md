@@ -1,0 +1,21 @@
+Welcome to the Asterisk wiki a place with in depth explanations of the architecture!
+
+Currently we are still in the idea/design stage in the lifecycle of Asterisk, so a lot of content here will change and evolve over time, this wiki is still a big work in progress.
+
+# What is Asterisk?
+
+Asterisk is [currently] a small hobbyist 8/16 bit CPU based on an in house RISC ISA, the instructions set definitions will be in the ISA page. It is designed primarily to be used by small projects with embedded applications, however since it open source, anyone can fork and use Asterisk as a starting point for their own projects. It is being implemented in VHDL, using the Xilinx ISE design suite. It is eventually going to be transitioned to  the RISC-V 32 and 64 ISA, it will be a performance class CPU by the RISC-V stage. Asterisk is being maintained by a small group of students from The Roman Ridge School's Advanced Robotics Team, see About Us for more information.
+
+# Contributing
+
+Asterisk is licensed under the Apache 2.0 license, and thus anyone can contribute and make it better!
+
+The docs can also be modified, please create a new [issue](github.com/trrsrobotics/Asterisk/issues) with the prefix ```[WIKI]```.
+
+# Table of Contents
+
+* [Specifications](github.com/trrsrobotics/Asterisk/wiki#specifications)
+* [ISA](github.com/trrsrobotics/Asterisk/wiki#isa)
+* [Micro Architecture]()
+* [Schematics](github.com/trrsrobotics/Asterisk/wiki#schematics)
+* [Roadmap](github.com/trrsrobotics/Asterisk/wiki#roadmap)
