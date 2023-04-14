@@ -14,8 +14,8 @@ The docs can also be modified, please create a new [issue](github.com/trrsroboti
 
 # Table of Contents
 
-* [Specifications](github.com/trrsrobotics/Asterisk/wiki#specifications)
-* [ISA](github.com/trrsrobotics/Asterisk/wiki#isa)
+* [Specifications](github.com/trrsrobotics/Asterisk/wiki/specifications)
+* [ISA](github.com/trrsrobotics/Asterisk/wiki/isa)
 * [Micro Architecture]()
-* [Schematics](github.com/trrsrobotics/Asterisk/wiki#schematics)
-* [Roadmap](github.com/trrsrobotics/Asterisk/wiki#roadmap)
+* [Schematics](github.com/trrsrobotics/Asterisk/wiki/schematics)
+* [Roadmap](github.com/trrsrobotics/Asterisk/wiki/roadmap)
