@@ -1,37 +1,62 @@
 # Instructions
  
-0: MW   reg, imm8/reg   -> reg = imm8/reg
+0: ```MW```   reg, imm8/reg   -> reg = imm8/reg
 <br>
-1: LW   reg, [imm16/HL] -> reg = [HL/imm16]
+1: ```LW```  reg, [imm16/LM] -> reg = [LM/imm16]
 <br>
-2: SW   [imm16/HL], reg -> [HL/imm16] = reg
+2: ```SW```   [imm16/LM], reg -> [LM/imm16] = reg
 <br>
-3: PUSH imm8/reg        -> [SP--] = imm8/reg
+3: ```PUSH``` imm8/reg        -> [SP--] = imm8/reg
 <br>
-4: POP  reg             -> reg = [++SP]
+4: ```POP```  reg             -> reg = [++SP]
 <br>
-5: LDA  [imm16]         -> HL = imm16
+5: ```LDA```  [imm16]         -> LM = imm16
 <br>
-6: JNZ  imm8/reg        -> PC = HL if imm8/reg != 0 else NOP
+6: ```JNZ```  imm8/reg        -> PC = LM if imm8/reg != 0 else NOP
 <br>
-7: INB  reg, imm8/reg   -> reg = PORT[imm8/reg]
+7: ```INB```  reg, imm8/reg   -> reg = PORT[imm8/reg]
 <br>
-8: OUTB imm8/reg, reg   -> PORT[imm8/reg] = reg
+8: ```OUTB``` imm8/reg, reg   -> PORT[imm8/reg] = reg
 <br>
-9: ADD^ reg, imm8/reg   -> reg = reg + imm8/reg
+9: ```ADD^``` reg, imm8/reg   -> reg = reg + imm8/reg
 <br>
-A: ADC^ reg, imm8/reg   -> reg = reg + imm8/reg + c
+A: ```ADC^``` reg, imm8/reg   -> reg = reg + imm8/reg + c
 <br>
-B: AND  reg, imm8/reg   -> reg = reg & imm8/reg
+B: ```AND```  reg, imm8/reg   -> reg = reg & imm8/reg
 <br>
-C: OR   reg, imm8/reg   -> reg = reg | imm8/reg
-D: NOR  reg, imm8/reg   -> reg = ~(reg | imm8/reg)
-E: CMP^ reg, imm8/reg   -> f = compare reg, imm8/reg (see below)
-F: SBB^ reg, imm8/reg   -> reg = reg - imm8/reg - b
+C: ```OR```   reg, imm8/reg   -> reg = reg | imm8/reg
+<br>
+D: ```NOR```  reg, imm8/reg   -> reg = ~(reg | imm8/reg)
+<br>
+E: ```CMP^``` reg, imm8/reg   -> f = compare reg, imm8/reg (see below)
+<br>
+F: ```SBB^``` reg, imm8/reg   -> reg = reg - imm8/reg - b
 
 # Registers
 
-WIP
+A [0]: GP Register
+
+B [1]: GP Register
+
+C [2]: GP Register
+
+D [3]: GP Register
+
+Z [4]: GP Register
+
+L [5]: GP Register / (L)east Significant Index Register
+
+M [6]: GP Register / (M)ost Significant Index Register
+
+F [7]: FLAGS Register (LSB to MSB)::
+  
+---LESS
+
+---EQUAL
+
+---CARRY
+
+---BORROW
 
 # Instruction Layout
 
