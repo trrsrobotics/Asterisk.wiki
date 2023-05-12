@@ -1,83 +1,54 @@
-# Instructions
- 
-0: ```MW```   reg, imm8/reg   -> reg = imm8/reg
-<br>
-1: ```LW```  reg, [imm16/LM] -> reg = [LM/imm16]
-<br>
-2: ```SW```   [imm16/LM], reg -> [LM/imm16] = reg
-<br>
-3: ```PUSH``` imm8/reg        -> [SP--] = imm8/reg
-<br>
-4: ```POP```  reg             -> reg = [++SP]
-<br>
-5: ```LDA```  [imm16]         -> LM = imm16
-<br>
-6: ```JNZ```  imm8/reg        -> PC = LM if imm8/reg != 0 else NOP
-<br>
-7: ```INB```  reg, imm8/reg   -> reg = PORT[imm8/reg]
-<br>
-8: ```OUTB``` imm8/reg, reg   -> PORT[imm8/reg] = reg
-<br>
-9: ```ADD^``` reg, imm8/reg   -> reg = reg + imm8/reg
-<br>
-A: ```ADC^``` reg, imm8/reg   -> reg = reg + imm8/reg + c
-<br>
-B: ```AND```  reg, imm8/reg   -> reg = reg & imm8/reg
-<br>
-C: ```OR```   reg, imm8/reg   -> reg = reg | imm8/reg
-<br>
-D: ```NOR```  reg, imm8/reg   -> reg = ~(reg | imm8/reg)
-<br>
-E: ```CMP^``` reg, imm8/reg   -> f = compare reg, imm8/reg (see below)
-<br>
-F: ```SBB^``` reg, imm8/reg   -> reg = reg - imm8/reg - b
+# CommaISA
 
-# Registers
+## Version: 0.0.1, 12|05|2023
 
-A [0]: GP Register
+New and improved, overhauled ISA:
 
-B [1]: GP Register
+Data Types:
+- Byte: 8 bits
+- Halfword: 16 bits
+- Word: 32 bits
 
-C [2]: GP Register
+Registers:
+- 16 general-purpose registers (R0-R15)
+- 1 program counter (PC)
+- 1 stack pointer (SP)
 
-D [3]: GP Register
+Instruction Set:
 
-Z [4]: GP Register
+Load/Store Instructions:
+- LD (Load): Load a value from memory to a register
+- ST (Store): Store a value from a register to memory
 
-L [5]: GP Register / (L)east Significant Index Register
+Arithmetic Instructions:
+- ADD: Add two values
+- SUB: Subtract two values
+- MUL: Multiply two values
+- DIV: Divide two values
 
-M [6]: GP Register / (M)ost Significant Index Register
+Logic Instructions:
+- AND: Bitwise AND two values
+- OR: Bitwise OR two values
+- XOR: Bitwise XOR two values
 
-F [7]: FLAGS Register (LSB to MSB)::
-  
----LESS
+Control Flow Instructions:
+- JMP (Jump): Unconditional jump to a label
+- JEQ (Jump if Equal): Jump to a label if two values are equal
+- JNE (Jump if Not Equal): Jump to a label if two values are not equal
+- JGT (Jump if Greater Than): Jump to a label if the first value is greater than the second value
+- JLT (Jump if Less Than): Jump to a label if the first value is less than the second value
+- CALL: Call a subroutine
+- RET (Return): Return from a subroutine
 
----EQUAL
+Input/Output Instructions:
+- IN: Read a byte from an input port
+- OUT: Write a byte to an output port
 
----CARRY
+Video Processing Instructions:
+- LOADVID (Load Video): Load a video frame from memory to a video processing hardware
+- DRAW (Draw): Draw an image to the video processing hardware
+- SYNC (Synchronize): Synchronize the video processing hardware with the CPU
 
----BORROW
-
-# Instruction Layout
-
-WIP
-
-# Memory Layout
-
-WIP
-
-# Memory Banking
-
-WIP
-
-# Ports
-
-WIP
-
-# Status Register
-
-WIP
-
-# Video
-
-WIP
+Expansion Instructions:
+- NOP (No Operation): Do nothing
+- HALT: Stop the CPU
