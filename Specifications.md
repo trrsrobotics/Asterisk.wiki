@@ -1,13 +1,19 @@
-# Specifications 
+# Specifications Draft 0.0.1; 12|05|23|
 
-== ASTERISK SPEC ==
+The processor will be designed to be clocked at a 75mhz frequency, it will house a video processing circuit and possibly later on an audio processing circuit.
 
-=== OVERVIEW ===
+The ISA is a 32-bit instruction set architecture (ISA) that is designed for use in embedded systems. It has a simple and efficient instruction set that is easy to learn and use. The ISA supports a wide range of operations, including arithmetic, logic, control flow, input/output, and video processing.
 
-* 8 bit data width (16 bit in R2)
-* 16 bit address bus, with 64KiB of memory space (8 regs) (32 bit with 128KiB in R2)
-* Will run on a 1~2 MHz frequency (frequency may go up to ~4 MHz through later revisions)
-* Memory banking through MB register, allowing for 384 memory banks (24 bit address space) with total size of ~24MiB of possible addressable memory (512 memory banks for ~32MiB for R2)
-* [OPTIONAL] Expansion port allowing for peripheral s and expansion of general functionality.
-* [OPTIONAL] Graphics embedded with 1~2MiB of dedicated graphics memory
-* [OPTIONAL] Audio circuitry allowing for simple audio processing
+The ISA has 16 general-purpose registers (R0-R15) that can be used to store data and values. It also has a program counter (PC) that points to the next instruction to be executed. The ISA has a stack pointer (SP) that is used to store the location of the top of the stack.
+
+The ISA has a variety of instructions that can be used to manipulate data. These instructions include arithmetic instructions (ADD, SUB, MUL, DIV), logic instructions (AND, OR, XOR), and shift instructions (SHL, SHR).
+
+The ISA also has a variety of instructions that can be used to control the flow of execution. These instructions include conditional jumps (JEQ, JNE, JGT, JLT), unconditional jumps (JMP), and calls (CALL).
+
+The ISA has a variety of instructions that can be used to input and output data. These instructions include input instructions (IN) and output instructions (OUT).
+
+The ISA has a variety of instructions that can be used to process video data. These instructions include load video instructions (LOADVID), draw instructions (DRAW), and sync instructions (SYNC).
+
+The ISA is a powerful and versatile ISA that can be used to implement a wide range of embedded systems. It is easy to learn and use, and it has a wide range of features that make it well-suited for use in embedded systems.
+
+[Thanks so much to <a href="bard.google.com">bard</a> for designing this specification document, loving the AI so far!!! ❤️]
