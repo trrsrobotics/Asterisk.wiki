@@ -10,7 +10,7 @@ Asterisk is [currently] a small hobbyist 32 bit CPU based on an in house RISC IS
 
 Asterisk is licensed under the Apache 2.0 license, and thus anyone can contribute and make it better!
 
-The docs can also be modified, please create a new <a href="github.com/trrsrobotics/Asterisk/issues/new">issue</a> with the prefix ```[WIKI]```.
+The docs can also be modified, please create a new <a href="https://github.com/trrsrobotics/Asterisk/issues/new">issue</a> with the prefix ```[WIKI]```.
 
 # Table of Contents
 
