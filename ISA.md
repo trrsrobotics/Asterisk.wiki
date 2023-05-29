@@ -4,8 +4,6 @@
 
 More registers, audio processing, extended datatypes:
 
-Here is a new draft for the RISC ISA, which is more effective, efficient, and sophisticated. It includes additional instructions for video processing and audio processing.
-
 **Data Types:**
 
 * Byte: 8 bits
@@ -66,7 +64,7 @@ Here is a new draft for the RISC ISA, which is more effective, efficient, and so
     * NOP (No Operation): Do nothing
     * HALT: Stop the CPU
 
-This new ISA is more effective, efficient, and sophisticated than the previous one. It has a wider range of data types, more instructions, and better support for multimedia processing. This makes it a more powerful and versatile platform for a wider range of applications. 
+This new ISA is more effective, efficient, and sophisticated than the previous one. It has a wider range of data types, more instructions, and better support for multimedia processing.
 
 ## Version: 0.0.1, 12|05|2023
 
