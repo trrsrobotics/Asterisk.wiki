@@ -15,5 +15,3 @@ The ISA has a variety of instructions that can be used to input and output data.
 The ISA has a variety of instructions that can be used to process video data. These instructions include load video instructions (LOADVID), draw instructions (DRAW), and sync instructions (SYNC).
 
 The ISA is a powerful and versatile ISA that can be used to implement a wide range of embedded systems. It is easy to learn and use, and it has a wide range of features that make it well-suited for use in embedded systems.
-
-[Thanks so much to <a href="bard.google.com">bard</a> for designing this specification document, loving the AI so far!!! ❤️]
