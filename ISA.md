@@ -1,6 +1,6 @@
 # CommaISA
 
-## Version: 0.0.3, 7|12|2023
+## Version: 0.0.3, 12|7|2023
 
 
 Simplified Instruction Set Architecture:
