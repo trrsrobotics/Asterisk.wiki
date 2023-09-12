@@ -1,3 +1,10 @@
+# Specifications Draft 0.0.2;
+12|09|23|
+
+Clock Speed: 1mhz - 5mhz
+ISA word size: 32
+Registers: 16 general-purpose (R0-R15) [includes Stack Pointer and Program Counter]
+
 # Specifications Draft 0.0.1; 12|05|23|
 
 The processor will be designed to be clocked at a 75mhz frequency, it will house a video processing circuit and possibly later on an audio processing circuit.
